@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本上海行李清单</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500&family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
+<style>
+/* VOICE everyday: a calm travel companion to read while packing
+   IDEA a JR rail line: each day is a station on one indigo line, with its weather
+   PICTURE the route of 9 stops, each with a rain mark and a temperature bar on one shared scale
+   COLOUR white ground, ink, indigo ai-iro line band, vermilion torii accent for rain and the progress
+   TYPE Noto Sans SC 900 display + Noto Sans SC text
+   LAYOUT laptop: route left (sticky), checklist right; phone: title, route, then checklist */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10141b);--ink:light-dark(#16181d,#eceef2);--mute:light-dark(#5b6170,#a3a9b6);--ai:light-dark(#22407a,#7ea3e6);--aibg:light-dark(#eaf0fa,#18233a);--shu:light-dark(#d4402a,#ff7a62);--line:light-dark(#dfe3ea,#2a3140);--card:light-dark(#ffffff,#161b24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-weight:900;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.band{background:var(--ai);color:#fff;padding-bottom:28px}
+:root[data-theme=dark] header.band{background:#1a2c52}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) header.band{background:#1a2c52}}
+header h1{font-size:clamp(32px,6vw,48px)}
+header p{margin:10px 0 0;max-width:62ch;opacity:.9}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:14px}
+.meta span{white-space:nowrap}
+.meta b{font-weight:700}
+</style>
+<header class="band"><div class="wrap">
+  <h1>12/8–12/18 日本和上海行李清单</h1>
+  <p>东京、河口湖、横滨、镰仓，再从成田飞上海。这一路冷而且多雨，比南旧金山白天冷 4 到 6 度。</p>
+  <div class="meta"><span><b>南旧金山本周</b> 13–16° / 8–9°，晴</span><span><b>日本这几天</b> 8–18° / 5–10°，常下雨</span><span><b>上海</b> 约 11° / 3–5°</span></div>
+</div></header>
+
+<style>
+main.band{padding-top:28px}
+.grid{display:grid;gap:clamp(24px,4vw,48px)}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}.route{position:sticky;top:16px}}
+h2{font-size:24px;margin-bottom:6px}
+.note{color:var(--mute);font-size:13px;margin:0 0 14px}
+.stops{list-style:none;margin:0;padding:0;position:relative}
+.stops::before{content:"";position:absolute;left:105px;top:20px;bottom:20px;width:6px;border-radius:3px;background:var(--ai)}
+.stop{display:grid;grid-template-columns:84px 24px minmax(0,1fr);gap:0 12px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+.stop:last-child{border-bottom:0}
+.dt{text-align:right;line-height:1.1}
+.dt b{display:block;font-size:18px;font-weight:900;white-space:nowrap}
+.dt small{font-size:13px;color:var(--mute)}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--bg);border:5px solid var(--ai);margin:3px auto 0;position:relative;z-index:1}
+.info{display:grid;gap:4px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.pl{font-weight:700;font-size:17px}
+.wx{font-size:14px;color:var(--mute)}
+.rain{font-size:13px;font-weight:700;white-space:nowrap;color:var(--shu)}
+.rain.low{color:var(--mute);font-weight:500}
+.temp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.track{position:relative;height:10px;border-radius:5px;background:var(--aibg)}
+.fill{position:absolute;top:0;bottom:0;border-radius:5px;background:linear-gradient(90deg,var(--ai),var(--shu))}
+.tv{font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tip{font-size:14px;margin:2px 0 0}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:8px 0 0 132px}
+.sub{display:block;margin-top:-4px;font-size:13px;color:var(--mute);font-family:"Noto Sans JP","Noto Sans SC",sans-serif}
+</style>
+<main class="band"><div class="wrap grid">
+
+<section class="route" aria-labelledby="rt">
+  <h2 id="rt">每天的天气</h2>
+  <p class="note"><b id="upd"></b> 来源 tenki.jp 和 Weathernews，每天自动更新一次。还没有预报的日子用往年平均。</p>
+  <ol class="stops" id="stops"></ol>
+  <div class="scale" aria-hidden="true"><span>0°</span><span>10°</span><span>20°</span></div>
+</section>
+
+<style>
+.ck{display:grid;gap:22px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.prog{flex:1 1 160px;height:10px;border-radius:5px;background:var(--aibg);overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--shu);transition:width .3s}
+.cnt{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ai)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--ai);outline-offset:2px}
+.grp{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:6px 16px 10px}
+.grp h3{font-size:17px;margin:10px 0 4px;display:flex;justify-content:space-between;gap:10px}
+.grp h3 span{font-size:13px;font-weight:500;color:var(--mute);white-space:nowrap}
+.it{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.it:first-of-type{border-top:0}
+.it input{appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--ai);border-radius:6px;display:grid;place-items:center;cursor:pointer;background:var(--bg)}
+.it input:checked{background:var(--ai)}
+.it input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-1px) rotate(45deg)}
+.it .t{flex:1}
+.it small{display:block;color:var(--mute);font-size:13px}
+.it.done .t>span{text-decoration:line-through;color:var(--mute)}
+.del{min-height:32px;padding:0 10px;font-size:13px;color:var(--mute)}
+form.add{display:flex;gap:8px;margin-top:8px}
+form.add input{flex:1;font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+</style>
+<section class="ck" aria-labelledby="pk">
+  <div>
+    <h2 id="pk">打包清单</h2>
+    <p class="note">勾选会保存在这个浏览器里，下次打开还在。</p>
+    <div class="bar"><div class="prog"><i id="pg"></i></div><span class="cnt" id="ct">0 / 0</span><button type="button" id="rs">全部清空</button></div>
+  </div>
+  <div id="groups" class="ck"></div>
+  <div class="grp">
+    <h3>自己加</h3>
+    <form class="add" id="af"><input id="ai" placeholder="比如：给朋友的礼物" aria-label="新增物品"><button type="submit">加入</button></form>
+    <div id="mine"></div>
+  </div>
+</section>
+
+</div></main>
+
+<script type="application/json" id="wx">
+{"updated":"12/6 下午（太平洋时间）",
+"days":[
+ {"d":"12/8","w":"周二","p":"到东京","s":"東京 Tokyo","x":"雨转多云","r":90,"hi":18,"lo":10,"t":"下午到，雨大概会停，外套带帽就好"},
+ {"d":"12/9","w":"周三","p":"河口湖","s":"Kawaguchiko","x":"多云转雨","r":80,"hi":10,"lo":8,"t":"一早出发，湖边有风，羽绒和帽子穿上","m":1},
+ {"d":"12/10","w":"周四","p":"河口湖 → 东京","s":"Kawaguchiko → 東京 Tokyo","x":"雨转多云","r":80,"hi":8,"lo":5,"t":"全程最冷的一天，晚上回东京也只有 8°"},
+ {"d":"12/11","w":"周五","p":"横滨一日游","s":"横浜 Yokohama","x":"多云偶有雨","r":70,"hi":11,"lo":7,"t":"港边风大，伞带上","m":1},
+ {"d":"12/12","w":"周六","p":"镰仓","s":"鎌倉 Kamakura","x":"多云转雨","r":80,"hi":11,"lo":8,"t":"寺庙石阶下雨很滑，穿防滑的鞋","m":1},
+ {"d":"12/13","w":"周日","p":"东京","s":"東京 Tokyo","x":"多云转晴","r":40,"hi":14,"lo":6,"t":"难得放晴，适合多走路"},
+ {"d":"12/14","w":"周一","p":"东京","s":"東京 Tokyo","x":"多云偶有雨","r":70,"hi":13,"lo":8,"t":""},
+ {"d":"12/15","w":"周二","p":"成田 → 上海","s":"Narita → Shanghai","x":"多云转晴","r":30,"hi":10,"lo":6,"t":"上海那边约 11° / 4°，湿冷","m":1},
+ {"d":"12/16–18","w":"","p":"上海","x":"往年平均","r":null,"hi":11,"lo":4,"t":"18 号离开，屋里不一定有暖气，带厚一点的睡衣","m":1}
+]}
+</script>
+<script>
+{
+let WX={updated:"",days:[]};
+try{WX=JSON.parse(document.getElementById("wx").textContent);}catch(e){}
+const days=WX.days||[];
+document.getElementById("upd").textContent=WX.updated?`最近更新：${WX.updated}`:"";
+const MIN=0,MAX=20,pc=v=>Math.max(0,Math.min(100,(v-MIN)/(MAX-MIN)*100));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("stops").innerHTML=days.map(o=>{const hi=Number(o.hi),lo=Number(o.lo),r=o.r==null?null:Number(o.r);return `<li class="stop${o.m?" move":""}">
+ <div class="dt"><b>${esc(o.d)}</b><small>${esc(o.w||"")}</small></div><div class="dot"></div>
+ <div class="info"><div class="top"><span class="pl">${esc(o.p)}</span><span class="wx">${esc(o.x)}</span>${r==null?"":`<span class="rain${r<50?" low":""}">降雨 ${r}%</span>`}</div>${o.s?`<span class="sub" lang="ja">${esc(o.s)}</span>`:""}
+ <div class="temp"><div class="track"><div class="fill" style="left:${pc(lo)}%;width:${pc(hi)-pc(lo)}%"></div></div><span class="tv">${hi}° / ${lo}°</span></div>
+ ${o.t?`<p class="tip">${esc(o.t)}</p>`:""}</div></li>`}).join("");
+
+const groups=[
+ {h:"衣服",s:"洋葱式穿法",i:[
+  ["保暖内衣 上下各 3 套","比如 Heattech，日本 Uniqlo 也能补"],["毛衣或抓绒 2–3 件",""],["轻羽绒，能压缩的","河口湖和上海一定用得到"],
+  ["防风防水外套，带帽子","下雨不想撑伞时很方便"],["长裤 3 条",""],["围巾、手套",""],["毛线帽","河口湖早上看富士山时"],
+  ["袜子多带几双","鞋湿了可以马上换"],["厚一点的睡衣","上海屋里湿冷"]]},
+ {h:"鞋",s:"防水和防滑最重要",i:[
+  ["防水运动鞋或短靴，鞋底防滑","主力鞋，别选麂皮或帆布"],["一双备用的好走路鞋","主力鞋湿了时换"],["鞋袋或塑料袋","装湿鞋"]]},
+ {h:"雨具",s:"12/8–12/12 天天可能下雨",i:[
+  ["折叠伞",""],["几个塑料袋或防水袋","装湿衣服、湿伞"],["手机防水袋",""]]},
+ {h:"随身和证件",s:"",i:[
+  ["护照",""],["成田飞上海的机票和行程",""],["日元现金和 Suica 西瓜卡",""],["人民币或支付宝、微信支付","上海基本都扫码"],
+  ["充电器、充电宝和数据线","充电宝要放随身行李"],["暖宝宝","日本便利店也买得到"],["润唇膏和护手霜","室内暖气很干"]]}
+];
+const KEY="tutu-pack-dec26";
+let st={c:{},mine:[]};
+try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.c)st=v;}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const item=(id,a,b,extra)=>`<label class="it${st.c[id]?" done":""}" for="${id}"><input type="checkbox" id="${id}" data-k="${id}"${st.c[id]?" checked":""}><span class="t"><span>${esc(a)}</span>${b?`<small>${esc(b)}</small>`:""}</span>${extra||""}</label>`;
+const render=()=>{
+ document.getElementById("groups").innerHTML=groups.map((g,gi)=>`<div class="grp"><h3>${g.h}${g.s?`<span>${g.s}</span>`:""}</h3>${g.i.map((x,ii)=>item(`g${gi}-${ii}`,x[0],x[1])).join("")}</div>`).join("");
+ document.getElementById("mine").innerHTML=st.mine.map(m=>item(m.id,m.t,"",`<button type="button" class="del" data-del="${esc(m.id)}">删除</button>`)).join("");
+ const all=document.querySelectorAll(".it input"),n=[...all].filter(x=>x.checked).length;
+ document.getElementById("ct").textContent=`${n} / ${all.length}`;
+ document.getElementById("pg").style.width=(all.length?n/all.length*100:0)+"%";
+};
+document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;if(e.target.checked)st.c[k]=1;else delete st.c[k];save();render();});
+document.addEventListener("click",e=>{const d=e.target.closest("[data-del]");if(!d)return;e.preventDefault();const id=d.dataset.del;st.mine=st.mine.filter(m=>m.id!==id);delete st.c[id];save();render();});
+document.getElementById("af").addEventListener("submit",e=>{e.preventDefault();const i=document.getElementById("ai"),t=i.value.trim();if(!t)return;st.mine.push({id:"m"+Date.now(),t});i.value="";save();render();});
+let armed=false;const rs=document.getElementById("rs");
+rs.addEventListener("click",()=>{if(!armed){armed=true;rs.textContent="再点一次确认";setTimeout(()=>{armed=false;rs.textContent="全部清空"},3000);return;}armed=false;rs.textContent="全部清空";st.c={};save();render();});
+render();
+}
+</script>
+</body>
+</html>
